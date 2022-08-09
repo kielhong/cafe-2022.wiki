@@ -7,6 +7,7 @@
   * description
   * categoryId
 * PUT /cafes
+* DELETE /cafes/{cafeId}
 
 ## Board
 * GET /boards?cafeId={cafeId}
