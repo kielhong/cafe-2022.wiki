@@ -6,7 +6,10 @@
   * name
   * description
   * categoryId
-* PUT /cafes
+* PUT /cafes/{cafeId}
+  * name
+  * description
+  * categoryId
 * DELETE /cafes/{cafeId}
 
 ## Board
