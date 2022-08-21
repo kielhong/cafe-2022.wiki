@@ -19,6 +19,7 @@
 * POST /boards
   * cafeId
   * name
+  * boardType: BoardType
   * listOrder
 
 ## Article
