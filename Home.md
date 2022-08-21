@@ -26,6 +26,7 @@
 * GET /articles?boardId={boardId}&page=1&size=15
 * GET /articles/{articleId}
 * POST /articles
+  * boardId
   * subject
   * body
   * user 
