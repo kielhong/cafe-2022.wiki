@@ -44,7 +44,7 @@
 
 ## Issue
 * MongoDB ZonedDateTime 이슈
- - Custom Converter 를 만들어야 함 - https://www.baeldung.com/spring-data-mongodb-zoneddatetime
+ * Custom Converter 를 만들어야 함 - https://www.baeldung.com/spring-data-mongodb-zoneddatetime
 * MongoDB LocalDateTime precision 이슈
- - https://stackoverflow.com/a/59987317/9339330
- - MongoDB Date type has a precision of milliseconds. nanoseconds 부분이 사라짐
+ * https://stackoverflow.com/a/59987317/9339330
+ * MongoDB Date type has a precision of milliseconds. nanoseconds 부분이 사라짐
